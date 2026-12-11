@@ -1,0 +1,21 @@
+{
+    "name": "ArenaSurvival.Lab4",
+    "rootNamespace": "ArenaSurvival.Lab4",
+    "references": [
+        "ArenaSurvival.Core",
+        "Cinemachine",
+        "Unity.TextMeshPro",
+        "Unity.ugui",
+        "Unity.Cinemachine",
+        "NewAssembly"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
